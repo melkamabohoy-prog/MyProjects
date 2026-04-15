@@ -1,6 +1,11 @@
-<!-- style.css-- > body {
+body {
   font-family: Arial;
-  margin: 0;
+  margin: 0px;
+  background-color: #f4f4f4;
+}
+h1 {
+  text-align: center;
+  margin-left: 120px;
 }
 
 header {
@@ -8,7 +13,7 @@ header {
   justify-content: space-between;
   background: #333;
   color: white;
-  padding: 15px;
+  padding: 30px;
 }
 
 nav a {
@@ -19,16 +24,18 @@ nav a {
 
 section {
   padding: 40px;
+  text-align: center;
 }
 
 .skills {
   display: flex;
   gap: 10px;
+  justify-content: space-around;
 }
 
 .skills div {
-  background: #eee;
-  padding: 10px;
+  background: blue;
+  padding: 20px;
 }
 
 .projects {
@@ -37,15 +44,20 @@ section {
 }
 
 .card {
-  border: 1px solid #ccc;
+  border: 5px solid orchid;
   padding: 20px;
   width: 200px;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
 }
 
 form {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  width: 300px;
+  align-items:;
 }
 
 button {
